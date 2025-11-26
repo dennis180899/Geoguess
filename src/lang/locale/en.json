@@ -5,6 +5,7 @@
     "medalsBtn": "MEDALS",
     "about": "ABOUT",
     "createMap": "Create Map",
+    "uploadHtml": "Upload HTML",
     "searchBar": {
       "customLoaded": "Custom map has been loaded",
       "enterCity": "Enter city, state or country"
@@ -113,6 +114,21 @@
       "label": "Map Name",
       "placeholder": "My favorite place"
     }
+  },
+  "DialogHtmlUpload": {
+    "title": "Upload HTML Code",
+    "text": "Text",
+    "url": "URL",
+    "file": "File",
+    "fileLabel": "Select HTML file",
+    "urlLabel": "HTML URL",
+    "OK": "OK",
+    "download": "Download HTML",
+    "clean": "Clean",
+    "preview": "Preview",
+    "previewPlaceholder": "HTML preview will be displayed here",
+    "urlError": "Error loading HTML file from URL",
+    "fileError": "Error reading HTML file"
   },
   "History": {
     "title": "History",

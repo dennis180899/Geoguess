@@ -38,17 +38,32 @@
                 :visibility="dialogCustom"
                 @change-visibility="changeDialogCustom"
             />
+            <v-btn
+                text
+                class="btn-html-upload"
+                color="primary"
+                height="50"
+                @click="dialogHtmlUpload = !dialogHtmlUpload"
+            >
+                <v-icon>mdi-code-tags</v-icon> {{ $t('Home.uploadHtml') }}
+            </v-btn>
+            <DialogHtmlUpload
+                :visibility="dialogHtmlUpload"
+                @change-visibility="changeDialogHtmlUpload"
+            />
         </div>
     </div>
 </template>
 <script>
 import DialogCustomMap from '@/components/home/DialogCustomMap';
+import DialogHtmlUpload from '@/components/home/DialogHtmlUpload';
 import DialogRoom from '@/components/dialogroom/DialogRoom';
 import { mapActions, mapGetters } from 'vuex';
 export default {
     components: {
         DialogRoom,
         DialogCustomMap,
+        DialogHtmlUpload,
     },
     props: {
         dialogCustomOpen: Boolean,
@@ -56,6 +71,7 @@ export default {
     data() {
         return {
             dialogCustom: this.dialogCustomOpen,
+            dialogHtmlUpload: false,
         };
     },
 
@@ -82,6 +98,9 @@ export default {
             this.dialogCustom = !this.dialogCustom;
 
             this.$router.push(this.dialogCustom ? '/custom' : '/');
+        },
+        changeDialogHtmlUpload() {
+            this.dialogHtmlUpload = !this.dialogHtmlUpload;
         },
     },
 };

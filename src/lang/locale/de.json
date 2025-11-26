@@ -5,6 +5,7 @@
     "medalsBtn": "MEDAILLEN",
     "about": "ÜBER",
     "createMap": "Karte erstellen",
+    "uploadHtml": "HTML hochladen",
     "searchBar": {
       "customLoaded": "Eine benutzerdefinierte Karte wurde geladen",
       "enterCity": "Geben Sie eine Stadt, Region oder ein Land ein"
@@ -113,6 +114,21 @@
       "label": "Kartenname",
       "placeholder": "Mein Lieblingsort"
     }
+  },
+  "DialogHtmlUpload": {
+    "title": "HTML-Code hochladen",
+    "text": "Text",
+    "url": "URL",
+    "file": "Datei",
+    "fileLabel": "HTML-Datei auswählen",
+    "urlLabel": "HTML-URL",
+    "OK": "Okay",
+    "download": "HTML herunterladen",
+    "clean": "Löschen",
+    "preview": "Vorschau",
+    "previewPlaceholder": "HTML-Vorschau wird hier angezeigt",
+    "urlError": "Fehler beim Laden der HTML-Datei von der URL",
+    "fileError": "Fehler beim Lesen der HTML-Datei"
   },
   "History": {
     "title": "Historie",
